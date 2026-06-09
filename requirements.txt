@@ -1,0 +1,14 @@
+# Frontend Dashboard
+streamlit>=1.32.0
+
+# Vector Database Client
+qdrant-client>=1.8.0
+
+# Official Gemini GenAI SDK
+google-genai
+
+# PDF text and table processing
+pypdf>=4.1.0
+
+# Environment management
+python-dotenv>=1.0.1
